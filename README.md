@@ -10,3 +10,13 @@
 * [Keen Slider](https://keen-slider.io/)
 * [Zod](https://zod.dev/)
 * [Expo DEV](https://expo.dev/)
+
+### Configuração
+
+O servidor lê a variável `DATABASE_URL` de um arquivo `server/.env`, que não é mais versionado. Antes de rodar o servidor, crie o seu a partir do exemplo:
+
+```
+cp server/.env.example server/.env
+```
+
+O valor padrão aponta para o banco SQLite local do projeto. Nunca commite o arquivo `.env` (ele já está no `.gitignore`).
